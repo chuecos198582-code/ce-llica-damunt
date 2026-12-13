@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>C.E. Lliçà d'Amunt · Web Oficial | Des de 1919</title>
+  <meta name="description" content="Web oficial del Club Esportiu Lliçà d'Amunt (fundat el 1919). Resultats i classificacions oficials FCF, cròniques del Primer Equip, els 22 equips i més de 100 anys d'història." />
+  <link rel="icon" type="image/png" href="https://files.fcf.cat/escudos/clubes/escudos/00100_0000833585_lliadamunt_200.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css?v=6" />
+</head>
+<body>
+  <!-- Capçalera i Menú Principal -->
+  <header class="site-header" id="site-header">
+    <div class="senyera-strip" aria-hidden="true"></div>
+    <div class="container header-inner">
+      <a href="#inici" class="brand" data-nav="inici">
+        <div class="brand-crest-wrap">
+          <img src="https://files.fcf.cat/escudos/clubes/escudos/00100_0000833585_lliadamunt_200.png" alt="Escut C.E. Lliçà d'Amunt" class="brand-crest" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">C.E. LLIÇÀ D'AMUNT</span>
+          <span class="brand-subtitle">Fent poble, fent club · Des de 1919</span>
+        </div>
+      </a>
+
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Obrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navegació principal">
+        <button class="nav-link active" data-nav="inici">Inici</button>
+        <div class="nav-dropdown">
+          <button class="nav-link" data-nav="club">
+            El Club
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="dropdown-menu">
+            <button data-nav="inici" data-scroll="resultats-fcf">Resultats</button>
+            <button data-nav="club" data-scroll="classificacions-section">Classificacions</button>
+            <button data-nav="club" data-scroll="equips-section">Els 22 equips temporada 26/27</button>
+            <button data-nav="club" data-scroll="instal-lacions-section">Camp Municipal Parc del Tenes</button>
+            <button data-nav="club" data-scroll="organigrama-section">Junta Directiva i Coordinació</button>
+            <button data-nav="club" data-scroll="contacte-section">Contacte i Ubicació</button>
+          </div>
+        </div>
+        <button class="nav-link" data-nav="inici" data-scroll="noticies-section">Notícies</button>
+        <button class="nav-link" data-nav="historia">Història</button>
+        <a href="https://forms.gle/moV6qkHjkuV55QXG8" target="_blank" rel="noopener" class="btn btn-gold nav-cta">
+          Preinscripció 26/27
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app-main">
+    <!-- ==================== VISTA 1: INICI ==================== -->
+    <section id="view-inici" class="view active">
+      <!-- Hero Principal Net -->
+      <div class="hero">
+        <div class="hero-bg-pattern"></div>
+        <div class="container hero-single">
+          <div class="hero-content">
+            <div class="hero-kicker">
+              <span class="kicker-tag">TEMPORADA 2026 / 2027</span>
+              <span class="kicker-motto">Un mateix color · Un mateix escut · Un mateix sentiment</span>
+            </div>
+            <h1 class="hero-title">
+              Sent poble, sent club, <span class="text-sky">sent Lliçà d'Amunt</span>
+            </h1>
+            <p class="hero-lead">
+              Benvinguts a la nova casa digital del Club Esportiu Lliçà d'Amunt. Consulta tots els resultats actualitzats del cap de setmana, coneix els nostres 22 equips i reviu més d'un segle d'història.
+            </p>
+            <div class="hero-actions">
+              <button class="btn btn-primary btn-lg" id="btn-go-results">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                Resultats del Cap de Setmana
+              </button>
+              <button class="btn btn-gold btn-lg" data-nav="club" data-scroll="classificacions-section">
+                Classificacions FCF
+              </button>
+              <button class="btn btn-outline-light btn-lg" data-nav="club" data-scroll="equips-section">
+                Veure els 22 Equips
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECCIÓ ESTRELLA: RESULTATS DEL CAP DE SETMANA (FCF LIVE) -->
+      <section class="section results-section" id="resultats-fcf">
+        <div class="container">
+          <div class="section-header-row">
+            <div>
+              <h2 class="section-title">Resultats del cap de setmana i pròxima jornada</h2>
+              <p class="section-subtitle section-subtitle-live">
+                <span class="live-indicator" aria-hidden="true"></span>
+                <span>Marcadors oficials i propers partits de tots els equips federats del C.E. Lliçà d'Amunt actualitzats. <strong class="sync-inline-date" id="fcf-sync-time">Actualitzat el 08/12/2026 a les 16:18h</strong></span>
+              </p>
+            </div>
+          </div>
+
+          <!-- Filtres ràpids de resultats (sense els requadres de resum eliminats) -->
+          <div class="filter-bar" id="results-filter-bar" role="tablist" aria-label="Filtrar resultats per categoria">
+            <button class="filter-pill active" data-rfilter="all">Tots els Equips FCF</button>
+            <button class="filter-pill" data-rfilter="senior-juvenil">1r Equip i Juvenil</button>
+            <button class="filter-pill" data-rfilter="f11-base">Futbol 11 (Cadet i Infantil)</button>
+            <button class="filter-pill" data-rfilter="f7-base">Futbol 7 i Debutants</button>
+            <button class="filter-pill" data-rfilter="femeni">Futbol Femení</button>
+          </div>
+
+          <!-- Graella de targetes de resultats -->
+          <div class="results-grid" id="results-grid">
+            <!-- Omplert dinàmicament per JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Crida visual als 22 equips (Totes les plantilles del club) -->
+      <section class="section club-banner-section">
+        <div class="container">
+          <div class="mapa-feature-card">
+            <div class="mapa-feature-text">
+              <span class="eyebrow eyebrow-light">EL MAPA DE LLIÇÀ · PLANTILLES 2026/2027</span>
+              <h2>Totes les Plantilles del Club: des de l'Escola fins al 1r Equip, Femení i Veterans</h2>
+              <p>
+                Som una família de <strong>22 equips</strong> que defensa l'escut blau celest cada cap de setmana al Camp Municipal Parc del Tenes i arreu de Catalunya. Explora totes les plantilles, categories, fotos oficials i classificacions.
+              </p>
+              <div class="stage-pills-preview">
+                <span>Escola</span>
+                <span>Prebenjamí (2)</span>
+                <span>Benjamí / S11 (7)</span>
+                <span>Aleví S12 (2)</span>
+                <span>Infantil (3)</span>
+                <span>Cadet (2)</span>
+                <span>Juvenil A (2)</span>
+                <span>1r Equip</span>
+                <span>Veterans i Veteranes (2)</span>
+              </div>
+              <div class="mapa-actions">
+                <button class="btn btn-gold btn-lg" data-nav="club" data-scroll="equips-section">Explorar les 22 Plantilles →</button>
+                <button class="btn btn-outline-light btn-lg" data-nav="club" data-scroll="classificacions-section">Veure Classificacions FCF</button>
+              </div>
+            </div>
+            <div class="mapa-feature-poster">
+              <img src="./img/mapa-llica.jpg" alt="El Mapa de Lliçà - 22 equips, +250 jugadors/es, +40 entrenadors/es" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- REQUADRE DE L'ESCUT I XIFRES DEL CLUB (Després dels resultats i les plantilles) -->
+      <section class="section crest-stats-section">
+        <div class="container">
+          <div class="crest-stats-banner">
+            <div class="crest-stats-identity">
+              <img src="https://files.fcf.cat/escudos/clubes/escudos/00100_0000833585_lliadamunt_200.png" alt="Escut oficial C.E. Lliçà d'Amunt" class="crest-banner-img" />
+              <div>
+                <span class="eyebrow eyebrow-light">ORGULL LLIÇANENC</span>
+                <h3>Club Esportiu Lliçà d'Amunt</h3>
+                <p>Un mateix color · Un mateix escut · Un mateix sentiment</p>
+              </div>
+            </div>
+            <div class="crest-stats-boxes">
+              <div class="stat-box">
+                <span class="stat-num stat-teams-val">22</span>
+                <span class="stat-label">Equips</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-num stat-players-val">+250</span>
+                <span class="stat-label">Jugadors/es</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-num stat-coaches-val">+40</span>
+                <span class="stat-label">Entrenadors/es</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-num stat-founded-val">1919</span>
+                <span class="stat-label">Fundació</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- NOTÍCIES -->
+      <section class="section news-section bg-soft" id="noticies-section">
+        <div class="container">
+          <div class="section-header-row">
+            <div>
+              <h2 class="section-title">Notícies</h2>
+              <p class="section-subtitle">Cròniques destacades i actualitat dels equips del C.E. Lliçà d'Amunt.</p>
+            </div>
+            <div style="display:flex;gap:0.65rem;flex-wrap:wrap;align-items:center;">
+              <button class="btn btn-outline-dark" id="btn-toggle-all-news" type="button">
+                Veure totes les notícies
+              </button>
+              <button class="btn btn-primary" data-nav="club" data-scroll="classificacions-section">
+                Veure Classificacions →
+              </button>
+            </div>
+          </div>
+          <div class="news-grid" id="news-grid">
+            <!-- Omplert per JS -->
+          </div>
+          <div class="news-archive-wrap" id="news-archive-wrap" style="display:none;">
+            <div class="news-archive-header">
+              <h3>Notícies anteriors</h3>
+              <span id="news-archive-count"></span>
+            </div>
+            <div class="news-grid" id="news-archive-grid">
+              <!-- Omplert per JS -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Patrocinadors -->
+      <section class="section sponsors-section">
+        <div class="container">
+          <div class="section-header-simple centered">
+            <span class="eyebrow">FENT POBLE AMB NOSALTRES</span>
+            <h2 class="section-title">Patrocinadors i Col·laboradors Oficials</h2>
+          </div>
+          <div class="sponsors-grid" id="sponsors-grid">
+            <!-- Omplert per JS -->
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== VISTA 2: EL CLUB (22 EQUIPS + CLASSIFICACIONS + ENTITAT) ==================== -->
+    <section id="view-club" class="view">
+      <div class="page-hero">
+        <div class="container">
+          <span class="eyebrow eyebrow-light">CLUB ESPORTIU LLIÇÀ D'AMUNT</span>
+          <h1>El Club, Plantilles i Classificacions</h1>
+          <p>Estructura esportiva completa dels 22 equips, totes les classificacions oficials de la FCF, instal·lacions i junta directiva.</p>
+          <div class="subnav-pills">
+            <button class="subnav-btn active" data-scroll="equips-section">Els 22 Equips</button>
+            <button class="subnav-btn" data-nav="inici" data-scroll="resultats-fcf">Resultats</button>
+            <button class="subnav-btn" data-scroll="classificacions-section">Classificacions</button>
+            <button class="subnav-btn" data-scroll="instal-lacions-section">Camp i Equipacions</button>
+            <button class="subnav-btn" data-scroll="organigrama-section">Junta i Cos Tècnic</button>
+            <button class="subnav-btn" data-scroll="contacte-section">Contacte</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- TOTS ELS 22 EQUIPS -->
+      <section class="section" id="equips-section">
+        <div class="container">
+          <div class="section-header-row">
+            <div>
+              <span class="eyebrow">TEMPORADA 2026 / 2027 · EL MAPA DE LLIÇÀ</span>
+              <h2 class="section-title">Totes les Plantilles del Club (22 Equips)</h2>
+              <p class="section-subtitle">Filtra per etapa formativa o modalitat. Fes clic a qualsevol equip per consultar la seva fotografia oficial, calendari de partits i classificació.</p>
+            </div>
+          </div>
+
+          <div class="filter-bar" id="teams-filter-bar">
+            <button class="filter-pill active" data-tfilter="all">Tots (22)</button>
+            <button class="filter-pill" data-tfilter="1r Equip">1r Equip</button>
+            <button class="filter-pill" data-tfilter="Juvenil A">Juvenil A (2)</button>
+            <button class="filter-pill" data-tfilter="Cadet">Cadet (2)</button>
+            <button class="filter-pill" data-tfilter="Infantil">Infantil (3)</button>
+            <button class="filter-pill" data-tfilter="Aleví">Aleví S12 (2)</button>
+            <button class="filter-pill" data-tfilter="Benjamí">Benjamí / S11 (7)</button>
+            <button class="filter-pill" data-tfilter="Prebenjamí">Prebenjamí (2)</button>
+            <button class="filter-pill" data-tfilter="Escola">Escola / Debutants</button>
+            <button class="filter-pill" data-tfilter="Veterans i Veteranes">Veterans i Veteranes (2)</button>
+            <button class="filter-pill filter-pill-accent" data-tfilter="femeni">Equips Femenins (4)</button>
+          </div>
+
+          <div class="teams-grid" id="teams-grid">
+            <!-- Omplert per JS -->
+          </div>
+
+          <!-- Requadre de l'escut i xifres després de totes les plantilles del club -->
+          <div class="crest-stats-banner" style="margin-top: 3rem;">
+            <div class="crest-stats-identity">
+              <img src="https://files.fcf.cat/escudos/clubes/escudos/00100_0000833585_lliadamunt_200.png" alt="Escut oficial C.E. Lliçà d'Amunt" class="crest-banner-img" />
+              <div>
+                <span class="eyebrow eyebrow-light">FENT POBLE · FENT CLUB</span>
+                <h3>Club Esportiu Lliçà d'Amunt</h3>
+                <p>Un mateix color · Un mateix escut · Un mateix sentiment</p>
+              </div>
+            </div>
+            <div class="crest-stats-boxes">
+              <div class="stat-box">
+                <span class="stat-num stat-teams-val">22</span>
+                <span class="stat-label">Equips</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-num stat-players-val">+250</span>
+                <span class="stat-label">Jugadors/es</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-num stat-coaches-val">+40</span>
+                <span class="stat-label">Entrenadors/es</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-num stat-founded-val">1919</span>
+                <span class="stat-label">Fundació</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CLASSIFICACIONS OFICIALS FCF DE TOTS ELS EQUIPS -->
+      <section class="section bg-soft" id="classificacions-section">
+        <div class="container">
+          <div class="section-header-row">
+            <div>
+              <span class="eyebrow">
+                <span class="live-indicator"></span>
+                DADES OFICIALS FEDERACIÓ CATALANA DE FUTBOL · 2026/2027
+              </span>
+              <h2 class="section-title">Classificacions de Tots els Equips del Club</h2>
+              <p class="section-subtitle">
+                Taules de classificació completes dels 18 equips federats del C.E. Lliçà d'Amunt amb punts, partits, gols i places d'ascens o promoció.
+              </p>
+            </div>
+          </div>
+
+          <!-- Filtres per etapa i selector directe d'equip -->
+          <div class="standings-controls">
+            <div class="filter-bar" id="standings-filter-bar" style="margin-bottom:0;">
+              <button class="filter-pill active" data-sfilter="all">Totes les Classificacions</button>
+              <button class="filter-pill" data-sfilter="senior-juvenil">1r Equip i Juvenil</button>
+              <button class="filter-pill" data-sfilter="f11-base">Cadet i Infantil</button>
+              <button class="filter-pill" data-sfilter="f7-base">Futbol 7 i Debutants</button>
+              <button class="filter-pill" data-sfilter="femeni">Futbol Femení</button>
+            </div>
+            <div class="standings-select-wrap">
+              <label for="standings-team-select">Anar a un equip:</label>
+              <select id="standings-team-select" class="standings-select">
+                <option value="all">Mostrar tots els equips de l'etapa</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="standings-list" id="standings-list">
+            <!-- Omplert per JS amb totes les taules FCF -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Instal·lacions i Equipacions -->
+      <section class="section" id="instal-lacions-section">
+        <div class="container">
+          <div class="two-col-feature" id="facilities-container">
+            <!-- Omplert per JS -->
+          </div>
+
+          <div class="kits-showcase" id="kits-container">
+            <!-- Omplert per JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Junta Directiva i Coordinació -->
+      <section class="section bg-soft" id="organigrama-section">
+        <div class="container">
+          <div class="section-header-simple">
+            <span class="eyebrow">ORGANIGRAMA DE L'ENTITAT</span>
+            <h2 class="section-title">Junta Directiva, Coordinació i Fisioteràpia</h2>
+          </div>
+          <div class="org-layout" id="org-container">
+            <!-- Omplert per JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Contacte i On Som -->
+      <section class="section" id="contacte-section">
+        <div class="container">
+          <div class="contact-card" id="contact-container">
+            <!-- Omplert per JS -->
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== VISTA 3: HISTÒRIA (1919 - 2026) ==================== -->
+    <section id="view-historia" class="view">
+      <div class="page-hero page-hero-history">
+        <div class="container">
+          <span class="eyebrow eyebrow-light">MÉS D'UN SEGLE DE PASSIÓ BLAU CEL · 1919 – 2026</span>
+          <h1>Història del C.E. Lliçà d'Amunt</h1>
+          <p id="history-intro"></p>
+        </div>
+      </div>
+
+      <!-- Cronologia Històrica -->
+      <section class="section">
+        <div class="container">
+          <div class="timeline" id="history-timeline">
+            <!-- Omplert per JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Himne Oficial del Club -->
+      <section class="section anthem-section">
+        <div class="container">
+          <div class="anthem-card" id="anthem-container">
+            <!-- Omplert per JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Trajectòria Històrica del Primer Equip -->
+      <section class="section bg-soft">
+        <div class="container">
+          <div class="section-header-simple">
+            <span class="eyebrow">PALMARÈS I CATEGORIA NACIONAL / TERRITORIAL</span>
+            <h2 class="section-title">Fites i Temporades Destacades del Primer Equip</h2>
+          </div>
+          <div class="seasons-table-wrap">
+            <table class="seasons-table">
+              <thead>
+                <tr>
+                  <th>Temporada</th>
+                  <th>Posició</th>
+                  <th>Categoria i Grup</th>
+                  <th>Fita / Observacions</th>
+                </tr>
+              </thead>
+              <tbody id="seasons-tbody">
+                <!-- Omplert per JS -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </section>
+    <!-- ==================== VISTA 4: TEXTOS LEGALS ==================== -->
+    <section id="view-legal" class="view">
+      <div class="page-hero">
+        <div class="container">
+          <h1>Textos legals</h1>
+          <p>Avís legal, política de privacitat i política de cookies del Club Esportiu Lliçà d'Amunt.</p>
+          <div class="subnav-pills">
+            <button class="subnav-btn" data-scroll="avis-legal">Avís legal</button>
+            <button class="subnav-btn" data-scroll="politica-privacitat">Política de privacitat</button>
+            <button class="subnav-btn" data-scroll="politica-cookies">Política de cookies</button>
+          </div>
+        </div>
+      </div>
+
+      <section class="section">
+        <div class="container legal-wrap">
+          <article class="legal-card" id="avis-legal">
+            <h2>Avís legal</h2>
+            <p class="legal-updated">Última actualització: desembre de 2026</p>
+            <h3>1. Dades identificatives</h3>
+            <p>En compliment de l'article 10 de la Llei 34/2002, de 11 de juliol, de serveis de la societat de la informació i de comerç electrònic (LSSI-CE), s'informa que aquest lloc web és titularitat de:</p>
+            <ul>
+              <li><strong>Titular:</strong> Club Esportiu Lliçà d'Amunt</li>
+              <li><strong>CIF:</strong> G61403366</li>
+              <li><strong>Domicili:</strong> Camp Municipal Parc del Tenes, Avinguda Països Catalans, 27, 08186 Lliçà d'Amunt (Barcelona)</li>
+              <li><strong>Correu electrònic:</strong> <a href="mailto:cellisaamunt@gmail.com">cellisaamunt@gmail.com</a></li>
+              <li><strong>Telèfon:</strong> 93 841 54 48 · 667 33 28 33</li>
+              <li><strong>Federació:</strong> Entitat afiliada a la Federació Catalana de Futbol (codi de club 6229)</li>
+            </ul>
+            <h3>2. Objecte</h3>
+            <p>Aquest web té com a finalitat informar sobre l'activitat esportiva del club: equips, resultats, classificacions, notícies, història, instal·lacions i inscripcions. L'accés i l'ús del web atribueixen la condició d'usuari i impliquen l'acceptació d'aquest avís legal.</p>
+            <h3>3. Propietat intel·lectual i industrial</h3>
+            <p>L'escut, el nom, els textos, les fotografies pròpies i el disseny d'aquest web són propietat del Club Esportiu Lliçà d'Amunt o s'utilitzen amb autorització. Queda prohibida la reproducció, distribució o transformació sense autorització expressa del club. Els resultats i les classificacions provenen de la informació pública de la Federació Catalana de Futbol, i els escuts dels altres clubs pertanyen als seus respectius titulars.</p>
+            <h3>4. Imatges de menors</h3>
+            <p>Les fotografies d'equips del futbol base es publiquen amb el consentiment dels pares, mares o tutors legals recollit en el moment de la inscripció. Qualsevol persona pot sol·licitar la retirada d'una imatge escrivint a <a href="mailto:cellisaamunt@gmail.com">cellisaamunt@gmail.com</a>.</p>
+            <h3>5. Responsabilitat</h3>
+            <p>El club treballa perquè la informació sigui correcta i actualitzada, però no garanteix l'absència d'errors en els resultats o classificacions, que tenen caràcter informatiu. La informació oficial és la publicada per la Federació Catalana de Futbol a fcf.cat. El club no es fa responsable dels continguts de webs de tercers enllaçades.</p>
+            <h3>6. Legislació aplicable</h3>
+            <p>Aquest avís legal es regeix per la legislació espanyola. Per a qualsevol controvèrsia, les parts se sotmeten als jutjats i tribunals que corresponguin segons la normativa vigent.</p>
+          </article>
+
+          <article class="legal-card" id="politica-privacitat">
+            <h2>Política de privacitat</h2>
+            <p class="legal-updated">Última actualització: desembre de 2026</p>
+            <h3>1. Responsable del tractament</h3>
+            <p>Club Esportiu Lliçà d'Amunt (CIF G61403366), Avinguda Països Catalans, 27, 08186 Lliçà d'Amunt. Contacte: <a href="mailto:cellisaamunt@gmail.com">cellisaamunt@gmail.com</a>.</p>
+            <h3>2. Dades que tractem i finalitats</h3>
+            <ul>
+              <li><strong>Consultes per correu o telèfon:</strong> nom i dades de contacte, per respondre la sol·licitud.</li>
+              <li><strong>Preinscripcions:</strong> dades del jugador o jugadora i dels tutors legals introduïdes al formulari de preinscripció, per gestionar l'alta al club, la tramitació de la llicència federativa i la comunicació amb les famílies.</li>
+              <li><strong>Imatges:</strong> fotografies d'equips i d'activitats per difondre l'activitat esportiva del club, amb el consentiment corresponent.</li>
+            </ul>
+            <p>Aquest web no té registre d'usuaris ni recull dades personals per si mateix.</p>
+            <h3>3. Base jurídica</h3>
+            <p>El consentiment de la persona interessada o dels seus tutors legals (art. 6.1.a RGPD), l'execució de la relació associativa i esportiva amb el club (art. 6.1.b RGPD) i el compliment d'obligacions legals i federatives (art. 6.1.c RGPD).</p>
+            <h3>4. Conservació</h3>
+            <p>Les dades es conserven mentre es mantingui la relació amb el club i, després, durant els terminis legalment exigibles.</p>
+            <h3>5. Destinataris</h3>
+            <p>Les dades només es comuniquen a la Federació Catalana de Futbol i a les entitats necessàries per tramitar llicències i assegurances esportives, o quan ho exigeixi una obligació legal. El formulari de preinscripció utilitza Google Forms (Google Ireland Ltd.).</p>
+            <h3>6. Drets</h3>
+            <p>Podeu exercir els drets d'accés, rectificació, supressió, oposició, limitació del tractament i portabilitat escrivint a <a href="mailto:cellisaamunt@gmail.com">cellisaamunt@gmail.com</a>, indicant el dret que exerciu i adjuntant còpia d'un document identificatiu. Si considereu que el tractament no és correcte, podeu presentar una reclamació davant l'Autoritat Catalana de Protecció de Dades (apdcat.gencat.cat).</p>
+          </article>
+
+          <article class="legal-card" id="politica-cookies">
+            <h2>Política de cookies</h2>
+            <p class="legal-updated">Última actualització: desembre de 2026</p>
+            <h3>1. Què són les cookies?</h3>
+            <p>Les cookies són petits fitxers que un lloc web desa al navegador per recordar informació sobre la visita.</p>
+            <h3>2. Cookies que utilitza aquest web</h3>
+            <table class="legal-table">
+              <thead><tr><th>Nom</th><th>Titular</th><th>Finalitat</th><th>Durada</th></tr></thead>
+              <tbody>
+                <tr><td>cellica_cookies</td><td>C.E. Lliçà d'Amunt</td><td>Recordar la vostra elecció sobre l'avís de cookies (emmagatzematge local tècnic)</td><td>Persistent fins que l'esborreu</td></tr>
+                <tr><td>Google Fonts</td><td>Google Ireland Ltd.</td><td>Càrrega de les tipografies del web; Google pot registrar l'adreça IP de la petició</td><td>Segons Google</td></tr>
+              </tbody>
+            </table>
+            <p>Aquest web <strong>no utilitza</strong> cookies publicitàries, de seguiment ni d'analítica. Els enllaços a Instagram, Facebook o fcf.cat porten a webs externes que tenen les seves pròpies polítiques de cookies.</p>
+            <h3>3. Com gestionar-les</h3>
+            <p>Podeu acceptar o rebutjar l'avís de cookies, i també podeu esborrar o bloquejar les cookies des de la configuració del navegador (Chrome, Firefox, Safari o Edge). Si voleu tornar a veure l'avís, feu clic a <button class="cookie-link" id="cookie-reopen">tornar a configurar les cookies</button>.</p>
+          </article>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <!-- Modal Detall d'Equip (Només lectura: Foto oficial + Calendari FCF + Enllaç Classificació) -->
+  <div class="modal-backdrop" id="team-modal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-team-title">
+      <button class="modal-close" id="modal-close-btn" aria-label="Tancar finestra">✕</button>
+      <div id="modal-team-body"></div>
+    </div>
+  </div>
+
+  <!-- Barra oficial FCF i Xarxes (ubicada abaix després dels patrocinadors) -->
+  <div class="topbar topbar-bottom">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span class="fcf-pill">
+          <span class="pulse-dot"></span>
+          Club FCF #6229 · Vallès Oriental
+        </span>
+        <span class="topbar-divider">|</span>
+        <span class="topbar-location">Camp Municipal Parc del Tenes · Av. Països Catalans, 27</span>
+      </div>
+      <div class="topbar-right">
+        <a href="https://www.fcf.cat/ca/clubs/llica-damunt-ce" target="_blank" rel="noopener" class="topbar-link">Fitxa Oficial FCF ↗</a>
+        <a href="https://www.instagram.com/cellicadamunt/" target="_blank" rel="noopener" class="social-chip" aria-label="Instagram oficial @cellicadamunt">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          <span>@cellicadamunt</span>
+        </a>
+        <a href="https://www.facebook.com/Clubesportiullicadamunt" target="_blank" rel="noopener" class="social-icon" aria-label="Facebook">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Peu de pàgina -->
+  <footer class="site-footer">
+    <div class="senyera-strip" aria-hidden="true"></div>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo-row">
+          <img src="https://files.fcf.cat/escudos/clubes/escudos/00100_0000833585_lliadamunt_200.png" alt="Escut C.E. Lliçà d'Amunt" width="54" height="54" />
+          <div>
+            <h3>Club Esportiu Lliçà d'Amunt</h3>
+            <p class="footer-slogan">Fent poble, fent club, fent Lliçà d'Amunt · Fundat el 1919</p>
+          </div>
+        </div>
+        <p class="footer-desc">
+          Entitat esportiva federada a la Federació Catalana de Futbol (codi 6229). Més de 250 jugadors i jugadores formant-se amb valors, respecte i passió pels colors blau celest i blanc.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navegació</h4>
+        <ul>
+          <li><button data-nav="inici" data-scroll="resultats-fcf">Resultats del Cap de Setmana</button></li>
+          <li><button data-nav="club" data-scroll="classificacions-section">Classificacions Oficials FCF</button></li>
+          <li><button data-nav="club" data-scroll="equips-section">El Club i els 22 Equips</button></li>
+          <li><button data-nav="historia">Història i Himne (1919–2026)</button></li>
+          <li><a href="https://forms.gle/moV6qkHjkuV55QXG8" target="_blank" rel="noopener">Preinscripció 2026/2027 ↗</a></li>
+          <li><a href="https://drive.google.com/file/d/15j7VwNjza1Y_Zk-ZbQbli5sGDk6owBs4/view?usp=sharing" target="_blank" rel="noopener">Codi Ètic del Club (PDF) ↗</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contacte i Camp</h4>
+        <ul class="footer-contact-list">
+          <li><strong>Camp Municipal Parc del Tenes</strong></li>
+          <li>Av. Països Catalans, 27 · 08186 Lliçà d'Amunt</li>
+          <li>Telèfon oficina: <a href="tel:+34938415448">93 841 54 48</a> · Mòbil: <a href="tel:+34667332833">667 33 28 33</a></li>
+          <li>Correu: <a href="mailto:cellisaamunt@gmail.com">cellisaamunt@gmail.com</a></li>
+        </ul>
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/cellicadamunt/" target="_blank" rel="noopener">Instagram @cellicadamunt</a>
+          <a href="https://www.fcf.cat/ca/clubs/llica-damunt-ce" target="_blank" rel="noopener">FCF Oficial</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Club Esportiu Lliçà d'Amunt (CIF G61403366). Tots els drets reservats.</span>
+      <nav class="footer-legal-links" aria-label="Textos legals">
+        <button data-nav="legal" data-scroll="avis-legal">Avís legal</button>
+        <button data-nav="legal" data-scroll="politica-privacitat">Política de privacitat</button>
+        <button data-nav="legal" data-scroll="politica-cookies">Política de cookies</button>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Avís de cookies -->
+  <div class="cookie-banner" id="cookie-banner" role="dialog" aria-live="polite" aria-label="Avís de cookies" hidden>
+    <p>
+      Aquesta web del <strong>Club Esportiu Lliçà d'Amunt</strong> només utilitza cookies tècniques necessàries i recursos de tercers (tipografies de Google Fonts i escuts de la FCF). No fem servir cookies publicitàries ni d'anàlisi.
+      <button class="cookie-link" data-nav="legal" data-scroll="politica-cookies">Més informació</button>
+    </p>
+    <div class="cookie-actions">
+      <button class="btn btn-primary" id="cookie-accept">Acceptar</button>
+      <button class="btn btn-cookie-reject" id="cookie-reject">Només necessàries</button>
+    </div>
+  </div>
+
+  <script src="./js/data-bundle.js?v=6"></script>
+  <script src="./js/app.js?v=6"></script>
+</body>
+</html>

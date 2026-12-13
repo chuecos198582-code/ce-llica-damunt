@@ -1,0 +1,820 @@
+{
+  "club": {
+    "name": "Club Esportiu Lliçà d'Amunt",
+    "shortName": "C.E. Lliçà d'Amunt",
+    "founded": 1919,
+    "fcfCode": "6229",
+    "fcfClubUrl": "https://www.fcf.cat/ca/clubs/llica-damunt-ce",
+    "delegation": "Vallès Oriental",
+    "slogan": "Fent poble, fent club, fent Lliçà d'Amunt",
+    "motto": "Un mateix color · Un mateix escut · Un mateix sentiment",
+    "crestUrl": "https://files.fcf.cat/escudos/clubes/escudos/00100_0000833585_lliadamunt_200.png",
+    "centenaryCrestUrl": "https://24ec4b2e93.cbaul-cdnwnd.com/b3f1c718d00edc5cfea3ba131315c485/200009845-49c0049c03/escut_invi_90x90.png",
+    "stats": {
+      "teams": "22",
+      "players": "+250",
+      "coaches": "+40",
+      "founded": "1919"
+    },
+    "contact": {
+      "stadium": "Camp Municipal Parc del Tenes",
+      "address": "Avinguda Països Catalans, 27 (Zona Esportiva), 08186 Lliçà d'Amunt, Barcelona",
+      "phone": "93 841 54 48",
+      "mobile": "667 33 28 33",
+      "email": "cellisaamunt@gmail.com",
+      "cif": "G61403366",
+      "mapsQuery": "Camp+de+Futbol+Municipal+Parc+del+Tenes+Llica+d'Amunt"
+    },
+    "social": {
+      "instagram": "https://www.instagram.com/cellicadamunt/",
+      "instagramHandle": "@cellicadamunt",
+      "facebook": "https://www.facebook.com/Clubesportiullicadamunt",
+      "twitter": "https://x.com/Llicadamunt",
+      "twitterHandle": "@Llicadamunt"
+    },
+    "board": [
+      {
+        "role": "President",
+        "name": "Carlos González"
+      },
+      {
+        "role": "Secretari",
+        "name": "Pedro Pablo Mendoza"
+      },
+      {
+        "role": "Tresorer",
+        "name": "Marc Jiménez"
+      },
+      {
+        "role": "Vocal",
+        "name": "Carlos Pérez"
+      }
+    ],
+    "technicalStaff": [
+      {
+        "area": "Coordinació Esportiva",
+        "members": [
+          "Juan Luis Sánchez",
+          "Marc Bellalta Díaz",
+          "Marc Pérez Morcillo"
+        ],
+        "schedule": "Dilluns, dimarts, dijous i divendres de 18:00 a 20:30 h"
+      },
+      {
+        "area": "Servei de Fisioteràpia",
+        "members": [
+          "Claudi Olivan Sibat"
+        ],
+        "schedule": "Dilluns, dimarts i dijous de 20:00 a 21:15 h"
+      }
+    ],
+    "facilities": {
+      "name": "Camp Municipal Parc del Tenes",
+      "surface": "Gespa artificial d'última generació i enllumenat LED (2022)",
+      "features": [
+        "Camp principal de Futbol 11 i dos camps transversals de Futbol 7",
+        "Pista annexa de gespa artificial «La Bombonera» per a l'Escola de Futbol Base",
+        "Grada coberta amb seients blau cel i accés adaptat",
+        "Aula d'estudi per als jugadors i jugadores del futbol base",
+        "Gimnàs, sala de fisioteràpia i bar-terrassa social"
+      ],
+      "imageUrl": "https://24ec4b2e93.cbaul-cdnwnd.com/b3f1c718d00edc5cfea3ba131315c485/200001925-0f88811c04/Parc%20Esportiu%20Tenes%20(Lli%C3%A7%C3%A0%20d-Amunt).jpg"
+    },
+    "kits": [
+      {
+        "title": "1a Equipació (Local)",
+        "supplier": "Inverse",
+        "description": "Samarreta blau celest amb detall de la senyera, pantaló blanc i mitgetes blau celest.",
+        "primaryColor": "#58B4EE",
+        "secondaryColor": "#FFFFFF"
+      },
+      {
+        "title": "2a Equipació (Visitant)",
+        "supplier": "Inverse",
+        "description": "Samarreta negra amb detalls celestes, pantaló negre i mitgetes negres.",
+        "primaryColor": "#161B22",
+        "secondaryColor": "#58B4EE"
+      },
+      {
+        "title": "3a Equipació (Alternativa)",
+        "supplier": "Inverse",
+        "description": "Samarreta taronja, pantaló blau marí i mitgetes blau celest.",
+        "primaryColor": "#F97316",
+        "secondaryColor": "#0F2952"
+      }
+    ]
+  },
+  "teams": [
+    {
+      "id": "primer-equip",
+      "name": "1r Equip",
+      "stage": "1r Equip",
+      "format": "Futbol 11",
+      "gender": "Masculí",
+      "tags": [
+        "senior",
+        "f11"
+      ],
+      "fcfSlug": "llica-damunt-ce-a-4cat",
+      "fcfName": "LLIÇA D'AMUNT, C.E. \"A\"",
+      "category": "Quarta Catalana",
+      "group": "Grup 10",
+      "fcfUrl": "https://www.fcf.cat/ca/clubs/llica-damunt-ce/categories/llica-damunt-ce-a-4cat",
+      "competitionUrl": "https://www.fcf.cat/ca/competicio/2026-2027/futbol-11/quarta-catalana/grup-10/resultats",
+      "photo": "./img/teams/primer-equip.jpg"
+    },
+    {
+      "id": "juvenil-a-masculi",
+      "name": "Juvenil A Masculí",
+      "stage": "Juvenil A",
+      "format": "Futbol 11",
+      "gender": "Masculí",
+      "tags": [
+        "f11",
+        "base"
+      ],
+      "fcfSlug": "llica-damunt-ce-a-2j",
+      "fcfName": "LLIÇÀ D'AMUNT, C.E. \"A\"",
+      "category": "Juvenil Segona Divisió",
+      "group": "Grup 21",
+      "fcfUrl": "https://www.fcf.cat/ca/clubs/llica-damunt-ce/categories/llica-damunt-ce-a-2j",
+      "photo": "./img/teams/juvenil-a-masculi.jpg"
+    },
+    {
+      "id": "juvenil-a-femeni",
+      "name": "Juvenil A Femení",
+      "stage": "Juvenil A",
+      "format": "Futbol 11",
+      "gender": "Femení",
+      "tags": [
+        "f11",
+        "femeni",
+        "base"
+      ],
+      "fcfSlug": "llica-damunt-ce-a-2jc",
+      "fcfName": "LLIÇA D'AMUNT, C.E. \"A\"",
+      "category": "Segona Divisió Femení Juvenil",
+      "group": "Grup 3",
+      "fcfUrl": "https://www.fcf.cat/ca/clubs/llica-damunt-ce/categories/llica-damunt-ce-a-2jc",
+      "photo": "./img/teams/juvenil-a-femeni.jpg"
+    },
+    {
+      "id": "cadet-sub15",
+      "name": "Cadet Sub15",
+      "stage": "Cadet",
+      "format": "Futbol 11",
+      "gender": "Masculí",
+      "tags": [
+        "f11",
+        "base"
+      ],
+      "fcfSlug": "llica-damunt-ce-a-2c15",
+      "fcfName": "LLIÇA D'AMUNT, C.E. \"A\"",
+      "category": "Cadet Segona Divisió S15",
+      "group": "Grup 10",
+      "fcfUrl": "https://www.fcf.cat/ca/clubs/llica-damunt-ce/categories/llica-damunt-ce-a-2c15",
+      "photo": "./img/teams/cadet-sub15.jpg"
+    },
+    {
+      "id": "cadet-femeni",
+      "name": "Cadet Femení",
+      "stage": "Cadet",
+      "format": "Futbol 11",
+      "gender": "Femení",
+      "tags": [
+        "f11",
+        "femeni",
+        "base"
+      ],
+      "fcfSlug": "llica-damunt-ce-a-2fc11",
+      "fcfName": "LLIÇA D'AMUNT, C.E. \"A\"",
+      "category": "Segona Divisió Femení Cadet F11",
+      "group": "Grup 3",
+      "fcfUrl": "https://www.fcf.cat/ca/clubs/llica-damunt-ce/categories/llica-damunt-ce-a-2fc11",
+      "photo": "./img/teams/cadet-femeni.jpg"
+    },
+    {
+      "id": "infantil-sub14a",
+      "name": "Infantil Sub14A",
+      "stage": "Infantil",
+      "format": "Futbol 11",
+      "gender": "Masculí",
+      "tags": [
+        "f11",
+        "base"
+      ],
+      "fcfSlug": "llica-damunt-ce-a-2i14",
+      "fcfName": "LLIÇA D'AMUNT, C.E. \"A\"",
+      "category": "Infantil Segona Divisió S14",
+      "group": "Grup 12",
+      "fcfUrl": "https://www.fcf.cat/ca/clubs/llica-damunt-ce/categories/llica-damunt-ce-a-2i14",
+      "photo": "./img/teams/infantil-sub14a.jpg"
+    },
+    {
+      "id": "infantil-sub14b",
+      "name": "Infantil Sub14B",
+      "stage": "Infantil",
+      "format": "Futbol 11",
+      "gender": "Masculí",
+      "tags": [
+        "f11",
+        "base"
+      ],
+      "fcfSlug": "llica-damunt-ce-b-2i14",
+      "fcfName": "LLIÇA D'AMUNT, C.E. \"B\"",
+      "category": "Infantil Segona Divisió S14",
+      "group": "Grup 13",
+      "fcfUrl": "https://www.fcf.cat/ca/clubs/llica-damunt-ce/categories/llica-damunt-ce-b-2i14",
+      "photo": "./img/teams/infantil-sub14b.jpg"
+    },
+    {
+      "id": "infantil-sub13",
+      "name": "Infantil Sub13",
+      "stage": "Infantil",
+      "format": "Futbol 11",
+      "gender": "Masculí",
+      "tags": [
+        "f11",
+        "base"
+      ],
+      "fcfSlug": "llica-damunt-ce-a-2i13",
+      "fcfName": "LLIÇA D'AMUNT, C.E. \"A\"",
+      "category": "Infantil Segona Divisió S13",
+      "group": "Grup 10",
+      "fcfUrl": "https://www.fcf.cat/ca/clubs/llica-damunt-ce/categories/llica-damunt-ce-a-2i13",
+      "photo": "./img/teams/infantil-sub13.jpg"
+    },
+    {
+      "id": "alevi-sub12a",
+      "name": "Aleví Sub12A",
+      "stage": "Aleví",
+      "format": "Futbol 7",
+      "gender": "Mixt / Masculí",
+      "tags": [
+        "f7",
+        "base"
+      ],
+      "fcfSlug": "llica-damunt-ce-a-3al12",
+      "fcfName": "LLIÇA D'AMUNT, C.E. \"A\"",
+      "category": "Tercera Divisió Aleví S12",
+      "group": "Grup 11",
+      "fcfUrl": "https://www.fcf.cat/ca/clubs/llica-damunt-ce/categories/llica-damunt-ce-a-3al12",
+      "photo": "./img/teams/alevi-sub12a.jpg"
+    },
+    {
+      "id": "alevi-sub12b",
+      "name": "Aleví Sub12B",
+      "stage": "Aleví",
+      "format": "Futbol 7",
+      "gender": "Mixt / Masculí",
+      "tags": [
+        "f7",
+        "base"
+      ],
+      "fcfSlug": "llica-damunt-ce-b-3al12",
+      "fcfName": "LLIÇA D'AMUNT, C.E. \"B\"",
+      "category": "Tercera Divisió Aleví S12",
+      "group": "Grup 13",
+      "fcfUrl": "https://www.fcf.cat/ca/clubs/llica-damunt-ce/categories/llica-damunt-ce-b-3al12",
+      "photo": "./img/teams/alevi-sub12b.jpg"
+    },
+    {
+      "id": "benjami-sub11a",
+      "name": "Sub11A (Benjamí / Aleví S11)",
+      "stage": "Benjamí",
+      "format": "Futbol 7",
+      "gender": "Mixt / Masculí",
+      "tags": [
+        "f7",
+        "base"
+      ],
+      "fcfSlug": "llica-damunt-ce-a-2al11",
+      "fcfName": "LLIÇA D'AMUNT, C.E. \"A\"",
+      "category": "Segona Divisió Aleví S11",
+      "group": "Grup 7",
+      "fcfUrl": "https://www.fcf.cat/ca/clubs/llica-damunt-ce/categories/llica-damunt-ce-a-2al11",
+      "photo": "./img/teams/benjami-sub11a.jpg"
+    },
+    {
+      "id": "benjami-sub11b",
+      "name": "Sub11B (Benjamí / Aleví S11)",
+      "stage": "Benjamí",
+      "format": "Futbol 7",
+      "gender": "Mixt / Masculí",
+      "tags": [
+        "f7",
+        "base"
+      ],
+      "fcfSlug": "llica-damunt-ce-b-3al11",
+      "fcfName": "LLIÇA D'AMUNT, C.E. \"B\"",
+      "category": "Tercera Divisió Aleví S11",
+      "group": "Grup 8",
+      "fcfUrl": "https://www.fcf.cat/ca/clubs/llica-damunt-ce/categories/llica-damunt-ce-b-3al11",
+      "photo": "./img/teams/benjami-sub11b.jpg"
+    },
+    {
+      "id": "benjami-sub11c",
+      "name": "Sub11C (Benjamí / Aleví S11)",
+      "stage": "Benjamí",
+      "format": "Futbol 7",
+      "gender": "Mixt / Masculí",
+      "tags": [
+        "f7",
+        "base"
+      ],
+      "fcfSlug": "llica-damunt-ce-c-3al11",
+      "fcfName": "LLIÇA D'AMUNT, C.E. \"C\"",
+      "category": "Tercera Divisió Aleví S11",
+      "group": "Grup 10",
+      "fcfUrl": "https://www.fcf.cat/ca/clubs/llica-damunt-ce/categories/llica-damunt-ce-c-3al11",
+      "photo": "./img/teams/benjami-sub11c.jpg"
+    },
+    {
+      "id": "benjami-sub10a",
+      "name": "Benjamí Sub10A",
+      "stage": "Benjamí",
+      "format": "Futbol 7",
+      "gender": "Mixt / Masculí",
+      "tags": [
+        "f7",
+        "base"
+      ],
+      "fcfSlug": "llica-damunt-ce-a-1b10",
+      "fcfName": "LLIÇA D'AMUNT, C.E. \"A\"",
+      "category": "Primera Divisió Benjamí S10",
+      "group": "Grup 8",
+      "fcfUrl": "https://www.fcf.cat/ca/clubs/llica-damunt-ce/categories/llica-damunt-ce-a-1b10",
+      "photo": "./img/teams/benjami-sub10a.jpg"
+    },
+    {
+      "id": "benjami-sub10b",
+      "name": "Benjamí Sub10B",
+      "stage": "Benjamí",
+      "format": "Futbol 7",
+      "gender": "Mixt / Masculí",
+      "tags": [
+        "f7",
+        "base"
+      ],
+      "fcfSlug": "llica-damunt-ce-b-3b10",
+      "fcfName": "LLIÇA D'AMUNT, C.E. \"B\"",
+      "category": "Tercera Divisió Benjamí S10",
+      "group": "Grup 7",
+      "fcfUrl": "https://www.fcf.cat/ca/clubs/llica-damunt-ce/categories/llica-damunt-ce-b-3b10",
+      "photo": "./img/teams/benjami-sub10b.jpg"
+    },
+    {
+      "id": "benjami-sub9a",
+      "name": "Benjamí Sub9A",
+      "stage": "Benjamí",
+      "format": "Futbol 7",
+      "gender": "Mixt / Masculí",
+      "tags": [
+        "f7",
+        "base"
+      ],
+      "fcfSlug": "llica-damunt-ce-a-2b9",
+      "fcfName": "LLIÇA D'AMUNT, C.E. \"A\"",
+      "category": "Segona Divisió Benjamí S9",
+      "group": "Grup 2",
+      "fcfUrl": "https://www.fcf.cat/ca/clubs/llica-damunt-ce/categories/llica-damunt-ce-a-2b9",
+      "photo": "./img/teams/benjami-sub9a.jpg"
+    },
+    {
+      "id": "benjami-femeni",
+      "name": "Benjamí Femení",
+      "stage": "Benjamí",
+      "format": "Futbol 7",
+      "gender": "Femení",
+      "tags": [
+        "f7",
+        "femeni",
+        "base"
+      ],
+      "fcfSlug": null,
+      "category": "Futbol 7 Femení Base",
+      "group": "Competició Comarcal / Formació",
+      "fcfUrl": null,
+      "photo": ""
+    },
+    {
+      "id": "prebenjami-sub8a",
+      "name": "Prebenjamí Sub8A",
+      "stage": "Prebenjamí",
+      "format": "Futbol 7",
+      "gender": "Mixt",
+      "tags": [
+        "f7",
+        "base"
+      ],
+      "fcfSlug": "llica-damunt-ce-a-pb8",
+      "fcfName": "LLIÇA D'AMUNT, C.E. \"A\"",
+      "category": "Prebenjamí S8",
+      "group": "Grup 10",
+      "fcfUrl": "https://www.fcf.cat/ca/clubs/llica-damunt-ce/categories/llica-damunt-ce-a-pb8",
+      "photo": "./img/teams/prebenjami-sub8a.jpg"
+    },
+    {
+      "id": "prebenjami-sub8b",
+      "name": "Prebenjamí Sub8B",
+      "stage": "Prebenjamí",
+      "format": "Futbol 7",
+      "gender": "Mixt",
+      "tags": [
+        "f7",
+        "base"
+      ],
+      "fcfSlug": null,
+      "category": "Prebenjamí S8",
+      "group": "Consell Esportiu Vallès Oriental (CEVO)",
+      "fcfUrl": "http://www.cevo.cat/",
+      "photo": "./img/teams/prebenjami-sub8b.jpg"
+    },
+    {
+      "id": "escola-debutants",
+      "name": "Escola (Debutants)",
+      "stage": "Escola",
+      "format": "Futbol Base",
+      "gender": "Mixt",
+      "tags": [
+        "escola",
+        "f7",
+        "base"
+      ],
+      "fcfSlug": "llica-damunt-ce-a-db",
+      "fcfName": "LLIÇA D'AMUNT, C.E. \"A\"",
+      "category": "Debutant",
+      "group": "Grup 3",
+      "fcfUrl": "https://www.fcf.cat/ca/clubs/llica-damunt-ce/categories/llica-damunt-ce-a-db",
+      "photo": "./img/teams/escola-debutants.jpg",
+      "competitionUrl": "https://www.fcf.cat/ca/competicio/2026-2027/debutant/grup-3/classificacio"
+    },
+    {
+      "id": "veterans",
+      "name": "Veterans",
+      "stage": "Veterans i Veteranes",
+      "format": "Futbol 11",
+      "gender": "Masculí",
+      "tags": [
+        "senior",
+        "veterans",
+        "f11"
+      ],
+      "fcfSlug": null,
+      "category": "Lliga de Veterans",
+      "group": "Vallès / Maresme",
+      "fcfUrl": null,
+      "photo": "./img/teams/veterans.jpg"
+    },
+    {
+      "id": "veteranes",
+      "name": "Veteranes",
+      "stage": "Veterans i Veteranes",
+      "format": "Futbol 7",
+      "gender": "Femení",
+      "tags": [
+        "senior",
+        "veterans",
+        "femeni",
+        "f7"
+      ],
+      "fcfSlug": null,
+      "category": "Futbol Femení Veteranes",
+      "group": "Vallès Oriental",
+      "fcfUrl": null,
+      "photo": "./img/teams/veteranes.jpg"
+    }
+  ],
+  "news": [
+    {
+      "title": "El 1r Equip és líder en solitari i ocupa plaça d'ascens directe amb Sergi Gallego pitxitxi (9 gols)!",
+      "createdAt": "08/12/2026",
+      "badge": "1r Equip · Líders Quarta Catalana",
+      "summary": "El Primer Equip de Jofre Ciurans comanda la classificació del Grup 10 de Quarta Catalana amb 21 punts en 9 partits després d'assaltar el camp del Mollet UE B (2-3, amb doblet de Francisco Olmo i gol decisiu de Marc Pérez al 80'). L'equip ocupa l'única plaça d'ascens directe a Tercera Catalana amb un partit menys que el segon classificat.",
+      "scorers": "Golejadors del 1r Equip: Sergi Gallego (9), Roger Masip (5), Edgar Casquete (4), Marc Pérez (3) i Francisco Olmo (2 a Mollet)",
+      "fcfSlug": "llica-damunt-ce-a-4cat",
+      "link": "https://www.fcf.cat/ca/competicio/2026-2027/quarta-catalana/grup-10/classificacio",
+      "linkLabel": "Veure classificació 1r Equip",
+      "image": "./img/teams/primer-equip.jpg"
+    },
+    {
+      "title": "El Sub11B es manté líder invicte en primera posició amb 25 punts i 65 gols a favor!",
+      "createdAt": "06/12/2026",
+      "badge": "Sub11B · 1r Classificat Invicte",
+      "summary": "Temporada espectacular del Sub11B al Grup 8 de Tercera Divisió Aleví S11: l'equip blau cel és 1r classificat en plaça d'ascens directe sense conèixer la derrota en tota la lliga (8 victòries i 1 empat en 9 jornades). Després de golejar a Montgat (4-9) i signar un vibrant empat al cim davant el CCE Tiana (2-2), defensa el liderat amb el millor balanç defensiu i ofensiu.",
+      "scorers": "Balanç FCF: 1a posició · 25 punts · 8 PG, 1 PE, 0 PP · 65 gols a favor (+47)",
+      "fcfSlug": "llica-damunt-ce-b-3al11",
+      "link": "https://www.fcf.cat/ca/competicio/2026-2027/tercera-divisio-alevi-s11/grup-8/classificacio",
+      "linkLabel": "Veure classificació Sub11B",
+      "image": "./img/teams/benjami-sub11b.jpg"
+    },
+    {
+      "title": "9 victòries en 9 partits! L'Aleví Sub12A és colíder amb 27 punts i torna a golejar al Parc del Tenes (11-1)",
+      "createdAt": "05/12/2026",
+      "badge": "Aleví Sub12A · Colíder (27/27 pts)",
+      "summary": "Ple absolut de triomfs per a l'Aleví Sub12A al Grup 11 de Tercera Divisió S12. Amb la contundent victòria per 11-1 davant el Caldes de Montbui B —que se suma al 1-9 a Tona i al 10-0 contra el Sant Fost—, l'equip suma els 27 punts possibles, empatat al capdamunt de la classificació i a un sol pas d'assaltar el liderat en solitari.",
+      "scorers": "Balanç FCF: Colíder (2n empatat a 27 pts amb el 1r) · 9/9 victòries · 74 gols a favor i només 11 en contra",
+      "fcfSlug": "llica-damunt-ce-a-3al12",
+      "link": "https://www.fcf.cat/ca/competicio/2026-2027/tercera-divisio-alevi-s12/grup-11/classificacio",
+      "linkLabel": "Veure classificació Sub12A",
+      "image": "./img/teams/alevi-sub12a.jpg"
+    },
+    {
+      "title": "Victòria èpica del Juvenil A al Municipal Parc del Tenes davant el FC Sant Celoni (4-3)!",
+      "createdAt": "03/12/2026",
+      "badge": "Juvenil A · Segona Divisió G.21",
+      "summary": "Partidàs d'alta tensió i caràcter del Juvenil A Masculí, que va fer vibrar l'afició amb un triomf per 4-3 contra el FC Sant Celoni C. És la segona victòria consecutiva a casa després del 4-2 davant el Sant Feliu de Codines, impulsant el Juvenil fins als 14 punts amb un potencial ofensiu demolidor de 37 gols marcats en 9 jornades.",
+      "scorers": "Últim marcador: C.E. Lliçà d'Amunt A 4 - 3 FC Sant Celoni C · 37 gols a favor a la lliga",
+      "fcfSlug": "llica-damunt-ce-a-2j",
+      "link": "https://www.fcf.cat/ca/competicio/2026-2027/juvenil-segona-divisio/grup-21/classificacio",
+      "linkLabel": "Veure classificació Juvenil A",
+      "image": "./img/teams/juvenil-a-masculi.jpg"
+    },
+    {
+      "title": "L'Infantil Sub13 (a 1 punt del líder!) i l'Infantil Sub14A es consoliden en 3a posició de Playoff d'Ascens",
+      "createdAt": "01/12/2026",
+      "badge": "Infantil S13 i S14A · Zona Playoff",
+      "summary": "El Futbol 11 formatiu del club brilla a la zona noble: l'Infantil Sub13 va encadenar a Martorelles (1-2) la quarta victòria seguida i se situa 3r amb 24 punts (8 victòries en 9 partits), a només 1 punt del liderat! Al seu torn, l'Infantil Sub14A també ocupa una meritòria 3a posició de promoció d'ascens al Grup 12 amb 21 punts i 47 gols a favor.",
+      "scorers": "Infantil Sub13: 3r amb 24 pts (a 1 pt del líder) · Infantil Sub14A: 3r amb 21 pts (+38 en diferència de gols)",
+      "fcfSlug": "llica-damunt-ce-a-2i13",
+      "link": "https://www.fcf.cat/ca/competicio/2026-2027/infantil-segona-divisio-s13/grup-10/classificacio",
+      "linkLabel": "Veure classificació Infantil S13",
+      "image": "./img/teams/infantil-sub13.jpg"
+    },
+    {
+      "title": "L'Escola Debutants es situa 2a del Grup 3 golejant el Mollet (8-0) i el Cadet Sub15 signa un rotund 9-0!",
+      "createdAt": "29/11/2026",
+      "badge": "Escola Debutants i Cadet Sub15",
+      "summary": "Cap de setmana inoblidable a casa: els més menuts de l'Escola (Debutants) van superar el Mollet UE A per 8-0 i ja són 2ns classificats del Grup 3 amb 10 punts, a només dos punts del primer lloc. A més, el Cadet Sub15 va protagonitzar una exhibició coral contra la UE Centelles B (9-0) per sumar confiança i escalar posicions a la lliga.",
+      "scorers": "Escola Debutants (Grup 3): 2a posició amb 10 pts (8-0 vs Mollet) · Cadet Sub15: Victòria 9-0 vs Centelles B",
+      "fcfSlug": "llica-damunt-ce-a-db",
+      "link": "https://www.fcf.cat/ca/competicio/2026-2027/debutant/grup-3/classificacio",
+      "linkLabel": "Veure lliga Debutants Grup 3",
+      "image": "./img/teams/escola-debutants.jpg"
+    },
+    {
+      "title": "Golejada d'autoritat al Parc del Tenes davant La Llagosta B (4-1) per consolidar la zona d'ascens",
+      "createdAt": "22/11/2026",
+      "badge": "1r Equip · Jornada 10",
+      "summary": "Partit rodó davant l'afició blau cel al Municipal Parc del Tenes. Una sortida elèctrica amb gols seguits de Kenai Miralles (16') i Roger Masip (18') va encarrilar el duel. A la segona meitat, després del 2-1 visitant, el capità Darío Sánchez (59') i Marc Pérez Morcillo (77') van sentenciar el 4-1 definitiu.",
+      "scorers": "Gols Lliçà: Kenai Miralles (16'), Roger Masip (18'), Darío Sánchez (59') i Marc Pérez Morcillo (77')",
+      "link": "https://www.fcf.cat/ca/partit/2026-2027/quarta-catalana/grup-10/jornada-10/llica-damunt-ce-a-4cat-vs-la-llagosta-cd-b-4cat",
+      "linkLabel": "Consultar acta oficial FCF",
+      "image": "https://24ec4b2e93.cbaul-cdnwnd.com/b3f1c718d00edc5cfea3ba131315c485/200007893-e5cdce5cdf/local2.jpg"
+    },
+    {
+      "title": "Remuntada de caràcter a Polinyà contra l'AEF Base Palau B (2-3) en tres minuts màgics",
+      "createdAt": "16/11/2026",
+      "badge": "1r Equip · Jornada 9",
+      "summary": "Edgar Casquete va igualar el gol matiner local just abans del descans (44'). Quan el partit es posava costa amunt amb el 2-1 al 46', Roger Masip (55') i Kenai Miralles (58') van capgirar el marcador en només tres minuts per sumar tres punts d'or lluny de casa.",
+      "scorers": "Gols Lliçà: Edgar Casquete (44'), Roger Masip (55') i Kenai Miralles (58')",
+      "link": "https://www.fcf.cat/ca/partit/2026-2027/quarta-catalana/grup-10/jornada-9/assespfbase-palau-2024-b-4cat-vs-llica-damunt-ce-a-4cat",
+      "linkLabel": "Consultar acta oficial FCF",
+      "image": "https://24ec4b2e93.cbaul-cdnwnd.com/b3f1c718d00edc5cfea3ba131315c485/200001896-0273903b29/fora2.jpg"
+    }
+  ],
+  "history": {
+    "intro": "Fundat pels volts de l'any 1919, el Club Esportiu Lliçà d'Amunt és una de les entitats esportives més longeves del Vallès Oriental: més d'un segle d'història fent poble a la vora del riu Tenes.",
+    "timeline": [
+      {
+        "year": "1919 – Anys 30",
+        "title": "Els orígens i els mestres blaugrana",
+        "text": "A principis del segle XX els joves lliçanencs disputaven partits en esplanades lliures de cultius contra pobles veïns. Pels volts de 1919 ja existia una primera estructura per competir als torneigs comarcals. Als anys vint un grup de joves fou entrenat per Agustí Sancho (migcampista del FC Barcelona), i cap al 1934 el defensa retirat del Barça Ricard Galícia també ajudà i vestí la samarreta lliçanenca. Figures com Miquel Cladellas, Rafael Soley, Josep Martí, Joan Sala, Isidre Lluch, Pere Gendra i Esteve Parera foren pilars d'aquells primers anys.",
+        "images": [
+          "https://24ec4b2e93.cbaul-cdnwnd.com/b3f1c718d00edc5cfea3ba131315c485/200000281-c4461c6692/fotohistoria1.jpg",
+          "https://24ec4b2e93.cbaul-cdnwnd.com/b3f1c718d00edc5cfea3ba131315c485/200000282-e15ace2569/fotohistoria2.jpg"
+        ]
+      },
+      {
+        "year": "Anys 30 – 1950",
+        "title": "De la pastura d'ovelles al Camp del Tenes i l'alta a la FCF (1940)",
+        "text": "Després de jugar prop de can Godanya, abans de la Guerra Civil els jugadors convenceren el pastor dels terrenys actuals perquè portés el ramat a un altre indret i desviaren l'antic camí de can Moncau. El setembre de 1940 l'entitat s'inscriu oficialment a la Federació Catalana de Futbol com a Club Deportivo Llissá de Munt (amb Bartomeu Sibat i Miquel Cladellas al capdavant). A mitjan anys 40, amb donatius del poble i mà d'obra voluntària, s'aixecaren la paret d'obra i els primers vestidors.",
+        "images": [
+          "https://24ec4b2e93.cbaul-cdnwnd.com/b3f1c718d00edc5cfea3ba131315c485/200000284-56f4a58e85/fotohistoria4.jpg",
+          "https://24ec4b2e93.cbaul-cdnwnd.com/b3f1c718d00edc5cfea3ba131315c485/200000286-4090542815/fotohistoria6.jpg"
+        ]
+      },
+      {
+        "year": "Anys 50 – 1974",
+        "title": "Diumenges èpics, Unión Deportiva Llisanense i compra municipal",
+        "text": "Sense dutxes al camp, els jugadors es rentaven hivern i estiu al rec de la mina de can Coll. Els desplaçaments es feien a peu, en bicicleta o al camió de la llet d'en Malé —cèlebre és l'anècdota dels anys 50 quan, després d'avariar-se el camió camí de Castellar del Vallès, l'equip pujà a una camioneta de transport porcí de Francesc Periques! Entre 1955 i 1974 el club s'anomenà Unión Deportiva Llisanense (presidit per Joan Sala Rocaries i Bartomeu Sibat). Després de les greus riuades del Tenes de 1962 i 1973, l'Ajuntament comprà els terrenys el 1973 i el 1974 es recuperà el nom tradicional.",
+        "images": [
+          "https://24ec4b2e93.cbaul-cdnwnd.com/b3f1c718d00edc5cfea3ba131315c485/200000294-c92b1ca246/fotohistoria8.jpg",
+          "https://24ec4b2e93.cbaul-cdnwnd.com/b3f1c718d00edc5cfea3ba131315c485/200000303-238c92486d/fotohistoria12.jpg"
+        ]
+      },
+      {
+        "year": "1986 – 1999",
+        "title": "L'escalada esportiva i l'històric ascens a Preferent (1998/99)",
+        "text": "El Primer Equip encadena grans èxits: campió i ascens a Segona Regional el 1986/87 i ascens a Primera Territorial el 1990/91. El cim arriba la temporada 1998/1999, sota la presidència de Tomás Gómez i amb Lluís Bach a la banqueta: en el playoff contra l'Sporting Martorell (victòria 4–2 a casa i empat 1–1 a Martorell acompanyats per tres autocars plens d'aficionats), el C.E. Lliçà d'Amunt assoleix el seu primer ascens a Regional Preferent, convertint-se en el segon club de la comarca rere l'EC Granollers.",
+        "images": [
+          "https://24ec4b2e93.cbaul-cdnwnd.com/b3f1c718d00edc5cfea3ba131315c485/200009996-2979f297a2/FotoEquipAscensPreferent.PNG",
+          "https://24ec4b2e93.cbaul-cdnwnd.com/b3f1c718d00edc5cfea3ba131315c485/200000314-eeed3f0e0b/fotohistoria20.jpg"
+        ]
+      },
+      {
+        "year": "2004 – 2018",
+        "title": "Creixement del futbol base, himne, grades cobertes i futbol femení",
+        "text": "El 2004 neix el Torneig Puiggraciós i s'integra l'Escola Esportiva Municipal al club. El 12 d'octubre de 2005, amb Jaume Seuma com a president i 19 equips, s'estrena l'himne oficial. El 2007 es cobreixen les grades amb seients blau cel i s'impulsa la captació d'equips femenins. El 2011/12 el Primer Equip es proclama campió de Tercera Catalana i puja a Segona Catalana (etapa seguida pels deu anys de presidència de José Ariza). L'estiu de 2016 s'hi instal·la nova gespa artificial, es crea «La Bombonera» per a l'Escola i l'aula d'estudi.",
+        "images": [
+          "https://24ec4b2e93.cbaul-cdnwnd.com/b3f1c718d00edc5cfea3ba131315c485/200001925-0f88811c04/Parc%20Esportiu%20Tenes%20(Lli%C3%A7%C3%A0%20d-Amunt).jpg",
+          "https://24ec4b2e93.cbaul-cdnwnd.com/b3f1c718d00edc5cfea3ba131315c485/200000318-7132e722df/fotohistoria24.jpg"
+        ]
+      },
+      {
+        "year": "2019 – Actualitat",
+        "title": "Centenari, modernització LED i un club de 22 equips",
+        "text": "El 2019 el club celebra els seus 100 anys d'història (1919–2019) amb escut commemoratiu i gimnàs propi. El febrer de 2022 l'assemblea ratifica la junta presidida per Carlos González i el maig de 2022 s'estrena l'enllumenat LED al Municipal Parc del Tenes. Amb equipacions personalitzades de la marca comarcal Inverse (des de 2025/26), el club viu un moment d'esplendor social amb 22 equips —des de l'Escola fins al 1r Equip, Femení, Veterans i Veteranes—, més de 250 jugadors i jugadores i més de 40 entrenadors i entrenadores.",
+        "images": [
+          "./img/mapa-llica.jpg",
+          "https://24ec4b2e93.cbaul-cdnwnd.com/b3f1c718d00edc5cfea3ba131315c485/200001998-d14f6d24a8/samarretespartit.jpg"
+        ]
+      }
+    ],
+    "anthem": {
+      "title": "Himne Oficial del C.E. Lliçà d'Amunt",
+      "year": "Estrenat el 12 d'octubre de 2005",
+      "credits": "Lletra: Ramos · Producció: Rodríguez",
+      "stanzas": [
+        [
+          "Lliçà, Lliçà, Lliçà d'Amunt!",
+          "Els partits guanyarem, lluitarem, per aconseguir el gol",
+          "Lliçà, Lliçà, Lliçà d'Amunt!",
+          "Els partits guanyarem, lluitarem, per aconseguir el gol"
+        ],
+        [
+          "Els nostres colors defensem amb moltíssima il·lusió",
+          "I alegries brindarem a tota la nostra afició,",
+          "Nostra afició, que és la millor!",
+          "Els partits guanyarem, lluitarem, per aconseguir el gol",
+          "Lliçà, Lliçà, Lliçà d'Amunt!",
+          "Els partits guanyarem, lluitarem, per aconseguir el gol"
+        ],
+        [
+          "Blau com el cel i blanc com la neu",
+          "Aquests són els colors que defensem",
+          "Passejarem per pobles i ciutats",
+          "La nostra ensenya amb orgull i dignitat"
+        ],
+        [
+          "Lliçà, Lliçà, Lliçà d'Amunt!",
+          "Els partits guanyarem, lluitarem, per aconseguir el gol",
+          "Lliçà, Lliçà, Lliçà d'Amunt!",
+          "Els partits guanyarem, lluitarem, per aconseguir el gol"
+        ],
+        [
+          "Entrenadors, delegats, amb respecte ens ensenyen a jugar",
+          "De petits hem d'entrenar, dur! Molt dur!",
+          "I així als contraris poder guanyar"
+        ],
+        [
+          "Lliçà, Lliçà, Lliçà d'Amunt!",
+          "Els partits guanyarem, lluitarem, per aconseguir el gol",
+          "Lliçà, Lliçà, Lliçà d'Amunt!",
+          "Els partits guanyarem, lluitarem, per aconseguir el gol"
+        ]
+      ]
+    },
+    "seasons": [
+      {
+        "season": "2026/27",
+        "pos": "En curs",
+        "category": "Quarta Catalana (Grup 10)",
+        "note": "Competició actual"
+      },
+      {
+        "season": "2025/26",
+        "pos": "5è",
+        "category": "Quarta Catalana (Grup 10)",
+        "note": "Zona alta / Playoff"
+      },
+      {
+        "season": "2024/25",
+        "pos": "14è",
+        "category": "Tercera Catalana (Grup 5)",
+        "note": "Descens a 4a Catalana"
+      },
+      {
+        "season": "2023/24",
+        "pos": "11è",
+        "category": "Tercera Catalana (Grup 9)",
+        "note": "Permanència"
+      },
+      {
+        "season": "2022/23",
+        "pos": "10è",
+        "category": "Tercera Catalana (Grup 9)",
+        "note": "Permanència"
+      },
+      {
+        "season": "2021/22",
+        "pos": "9è",
+        "category": "Tercera Catalana (Grup 9)",
+        "note": "Permanència"
+      },
+      {
+        "season": "2018/19",
+        "pos": "7è",
+        "category": "Tercera Catalana (Grup 9)",
+        "note": "Any del Centenari"
+      },
+      {
+        "season": "2017/18",
+        "pos": "2n",
+        "category": "Quarta Catalana (Grup 9)",
+        "note": "Ascens en playoff a 3a Catalana",
+        "highlight": true
+      },
+      {
+        "season": "2011/12",
+        "pos": "1r",
+        "category": "Tercera Catalana (Grup 9)",
+        "note": "Campió i ascens a 2a Catalana",
+        "highlight": true
+      },
+      {
+        "season": "2007/08",
+        "pos": "3r",
+        "category": "Primera Territorial (Grup 4)",
+        "note": "A un pas de Preferent"
+      },
+      {
+        "season": "2001/02",
+        "pos": "1r",
+        "category": "Segona Territorial (Grup 9)",
+        "note": "Campió i ascens a 1a Territorial",
+        "highlight": true
+      },
+      {
+        "season": "1999/00",
+        "pos": "16è",
+        "category": "Regional Preferent (Grup 1)",
+        "note": " Màxima categoria històrica"
+      },
+      {
+        "season": "1998/99",
+        "pos": "2n",
+        "category": "Primera Territorial (Grup 4)",
+        "note": "Ascens històric en playoff a Preferent!",
+        "highlight": true
+      },
+      {
+        "season": "1990/91",
+        "pos": "2n",
+        "category": "Segona Regional (Grup 4)",
+        "note": "Ascens a Primera Territorial",
+        "highlight": true
+      },
+      {
+        "season": "1986/87",
+        "pos": "1r",
+        "category": "Tercera Regional (Grup 9)",
+        "note": "Campió i ascens a Segona Regional",
+        "highlight": true
+      },
+      {
+        "season": "1973/74",
+        "pos": "12è",
+        "category": "Tercera Regional (Grup 3)",
+        "note": "Estrena del camp de propietat municipal"
+      }
+    ]
+  },
+  "sponsors": [
+    {
+      "name": "Ajuntament de Lliçà d'Amunt",
+      "logo": "https://24ec4b2e93.cbaul-cdnwnd.com/b3f1c718d00edc5cfea3ba131315c485/200009928-213c1213c3/Ajuntament.png",
+      "url": "https://www.llicamunt.cat/"
+    },
+    {
+      "name": "AGD Desamiantados",
+      "logo": "https://24ec4b2e93.cbaul-cdnwnd.com/b3f1c718d00edc5cfea3ba131315c485/200009837-98adb98add/AGD.jpg",
+      "url": null
+    },
+    {
+      "name": "Vivers Ernest",
+      "logo": "https://24ec4b2e93.cbaul-cdnwnd.com/b3f1c718d00edc5cfea3ba131315c485/200009953-1931a1931d/ViversErnest.png",
+      "url": null
+    },
+    {
+      "name": "Restaurant La Cruïlla",
+      "logo": "https://24ec4b2e93.cbaul-cdnwnd.com/b3f1c718d00edc5cfea3ba131315c485/200009963-8064080642/CRUILLA.PNG",
+      "url": null
+    },
+    {
+      "name": "La Lliçanenca",
+      "logo": "https://24ec4b2e93.cbaul-cdnwnd.com/b3f1c718d00edc5cfea3ba131315c485/200009903-bc0d8bc0da/La%20lli%C3%A7anenca.PNG",
+      "url": "http://www.lallicanenca.org/"
+    },
+    {
+      "name": "Ferreteria Estornell",
+      "logo": "https://24ec4b2e93.cbaul-cdnwnd.com/b3f1c718d00edc5cfea3ba131315c485/200009909-8a63c8a63e/Ferreteria%20Estornell.PNG",
+      "url": "https://bricoestornell.com/es"
+    },
+    {
+      "name": "Centre Odontològic Lliçà d'Amunt",
+      "logo": "https://24ec4b2e93.cbaul-cdnwnd.com/b3f1c718d00edc5cfea3ba131315c485/200009934-9f36c9f36f/Centre%20Odontologic.png",
+      "url": "https://www.dentalsilviakotler.com/"
+    }
+  ]
+}
