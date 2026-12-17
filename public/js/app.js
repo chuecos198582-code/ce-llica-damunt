@@ -173,7 +173,7 @@ function jumpToTeamStandings(fcfSlug) {
   if (sel) sel.value = selectedStandingsSlug;
   renderStandingsSection();
   closeModal();
-  switchView('club', 'classificacions-section');
+  switchView('inici', 'classificacions-section');
 }
 
 function handleInitialHash() {
