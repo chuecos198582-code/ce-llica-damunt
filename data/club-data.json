@@ -498,6 +498,17 @@
       "image": "./img/teams/primer-equip.jpg"
     },
     {
+      "title": "L'Escola Debutants es juga la lliga a Les Franqueses! Si guanya, serà campió en el seu primer any!",
+      "createdAt": "17/12/2026",
+      "badge": "Escola Debutants · Final de Lliga!",
+      "summary": "Fita històrica a tocar per als més petits del club: l'Escola Debutants visita aquest dissabte 19 de desembre (10:45h) el camp del CF Les Franqueses A en l'últim partit de la lliga. Amb 10 punts (2ns, a només 2 punts del Montmeló A que ja ha acabat), si els blau cel guanyen es proclamaran campions de lliga del Grup 3 en el seu primer any com a debutants!",
+      "scorers": "Cita decisiva: Les Franqueses A vs Lliçà d'Amunt A (ds 19/12, 10:45h) · Si guanyem, campions (13 pts)!",
+      "fcfSlug": "llica-damunt-ce-a-db",
+      "link": "https://www.fcf.cat/ca/competicio/2026-2027/debutant/grup-3/classificacio",
+      "linkLabel": "Veure classificació Escola Debutants",
+      "image": "./img/teams/escola-debutants.jpg"
+    },
+    {
       "title": "Duel directe pel liderat! L'Infantil Sub13 (2n, 27 pts) visita diumenge el camp del líder Lliçà de Vall (28 pts)",
       "createdAt": "17/12/2026",
       "badge": "Infantil Sub13 · Pròxima Jornada",
@@ -562,17 +573,6 @@
       "link": "https://www.fcf.cat/ca/competicio/2026-2027/tercera-divisio-alevi-s11/grup-8/classificacio",
       "linkLabel": "Veure classificació Sub11B",
       "image": "./img/teams/benjami-sub11b.jpg"
-    },
-    {
-      "title": "Empat lluitat de l'Infantil Sub14B al derbi (1-1) i cita de l'Escola Debutants dissabte a Les Franqueses",
-      "createdAt": "17/12/2026",
-      "badge": "Infantil Sub14B i Escola Debutants",
-      "summary": "En el partit ajornat disputat aquest dimecres 16 de desembre, l'Infantil Sub14B va empatar 1-1 amb el Lliçà de Vall B i escala fins a l'11è lloc (10 pts). D'altra banda, l'Escola Debutants (2a del Grup 3 amb 10 pts) tanca l'any visitant Les Franqueses A aquest dissabte 19 de desembre a les 10:45h.",
-      "scorers": "Infantil S14B: 1-1 vs Lliçà Vall B (11è, 10 pts) · Debutants: a Les Franqueses (ds 19/12, 10:45h)",
-      "fcfSlug": "llica-damunt-ce-a-db",
-      "link": "https://www.fcf.cat/ca/competicio/2026-2027/debutant/grup-3/classificacio",
-      "linkLabel": "Veure classificació Debutants G.3",
-      "image": "./img/teams/escola-debutants.jpg"
     }
   ],
   "history": {

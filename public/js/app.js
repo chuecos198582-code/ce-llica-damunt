@@ -60,21 +60,8 @@ async function init() {
     }
   }
 
-  setupNewsToggle();
   setupCookieBanner();
   handleInitialHash();
-}
-
-function setupNewsToggle() {
-  const btn = document.getElementById('btn-toggle-all-news');
-  const wrap = document.getElementById('news-archive-wrap');
-  if (!btn || !wrap) return;
-  btn.addEventListener('click', () => {
-    const open = wrap.style.display === 'none';
-    wrap.style.display = open ? 'block' : 'none';
-    btn.textContent = open ? 'Amagar notícies anteriors' : 'Veure totes les notícies';
-    if (open) wrap.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  });
 }
 
 function setupCookieBanner() {
@@ -605,6 +592,10 @@ function renderTeamsGrid() {
 }
 
 function newsCardHtml(item) {
+  const actionBtn = item.fcfSlug
+    ? `<button type="button" class="btn btn-primary" data-jump-standing="${escapeAttr(item.fcfSlug)}" style="align-self:flex-start;">${escapeHtml(item.linkLabel)}</button>`
+    : `<a href="${escapeAttr(item.link)}" target="_blank" rel="noopener" class="btn btn-primary" style="align-self:flex-start;">${escapeHtml(item.linkLabel)} ↗</a>`;
+
   return `
     <article class="news-card">
       <div class="news-img-wrap">
@@ -618,9 +609,7 @@ function newsCardHtml(item) {
         <h3>${escapeHtml(item.title)}</h3>
         <p>${escapeHtml(item.summary)}</p>
         ${item.scorers ? `<div class="news-scorers-box">⚽ ${escapeHtml(item.scorers)}</div>` : ''}
-        <a href="${escapeAttr(item.link)}" target="_blank" rel="noopener" class="btn btn-primary" style="align-self:flex-start;">
-          ${escapeHtml(item.linkLabel)} ↗
-        </a>
+        ${actionBtn}
       </div>
     </article>
   `;
@@ -629,18 +618,11 @@ function newsCardHtml(item) {
 function renderNews() {
   const grid = document.getElementById('news-grid');
   if (!grid || !clubData.news) return;
-  const FEATURED = 4;
-  const featured = clubData.news.slice(0, FEATURED);
-  const older = clubData.news.slice(FEATURED);
 
-  grid.innerHTML = featured.map(newsCardHtml).join('');
-
-  const archiveGrid = document.getElementById('news-archive-grid');
-  const archiveCount = document.getElementById('news-archive-count');
-  const toggleBtn = document.getElementById('btn-toggle-all-news');
-  if (archiveGrid) archiveGrid.innerHTML = older.map(newsCardHtml).join('');
-  if (archiveCount) archiveCount.textContent = `${older.length} notícies`;
-  if (toggleBtn) toggleBtn.style.display = older.length ? '' : 'none';
+  grid.innerHTML = clubData.news.map(newsCardHtml).join('');
+  grid.querySelectorAll('[data-jump-standing]').forEach((btn) => {
+    btn.addEventListener('click', () => jumpToTeamStandings(btn.getAttribute('data-jump-standing')));
+  });
 }
 
 function renderSponsors() {
