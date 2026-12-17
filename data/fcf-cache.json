@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T18:54:00.000Z",
+  "updatedAt": "2026-12-17T16:26:00.000Z",
   "season": "2026/2027",
   "clubCode": "6229",
   "liveFetched": true,
@@ -744,26 +744,38 @@
     "llica-damunt-ce-b-2i14": {
       "group": "GRUP 13",
       "lastMatch": {
-        "matchday": "J.10",
-        "date": "12/12/26",
-        "homeTeam": "LLIÇA D'AMUNT, C.E. \"B\"",
-        "awayTeam": "ESCOLA F. BASE SENTMENAT \"A\"",
-        "homeScore": 1,
-        "awayScore": 5,
-        "homeCrest": "https://files.fcf.cat/escudos/clubes/escudos/00100_0000833585_lliadamunt_200.png",
-        "awayCrest": "https://files.fcf.cat/escudos/clubes/escudos/00100_0001190103_6412_EFB_Sentmenat.png"
-      },
-      "nextMatch": {
         "matchday": "J.8",
         "date": "16/12/26",
-        "time": "19:00",
         "homeTeam": "LLIÇA D'AMUNT, C.E. \"B\"",
         "awayTeam": "LLIÇA DE VALL C.F. \"B\"",
-        "opponent": "LLIÇA DE VALL C.F. \"B\"",
+        "homeScore": 1,
+        "awayScore": 1,
         "homeCrest": "https://files.fcf.cat/escudos/clubes/escudos/00100_0000833585_lliadamunt_200.png",
         "awayCrest": "https://files.fcf.cat/escudos/clubes/escudos/00100_0001272541_lliqui.png"
       },
+      "nextMatch": {
+        "matchday": "J.11",
+        "date": "19/12/26",
+        "time": "15:00",
+        "homeTeam": "LA LLAGOSTA, C.D. \"A\"",
+        "awayTeam": "LLIÇA D'AMUNT, C.E. \"B\"",
+        "opponent": "LA LLAGOSTA, C.D. \"A\"",
+        "homeCrest": "https://files.fcf.cat/escudos/clubes/escudos/00100_0000174942_untitled.png",
+        "awayCrest": "https://files.fcf.cat/escudos/clubes/escudos/00100_0000833585_lliadamunt_200.png"
+      },
       "matches": [
+        {
+          "matchday": "J.8",
+          "date": "16/12/26",
+          "time": "",
+          "status": "played",
+          "homeTeam": "LLIÇA D'AMUNT, C.E. \"B\"",
+          "awayTeam": "LLIÇA DE VALL C.F. \"B\"",
+          "homeScore": 1,
+          "awayScore": 1,
+          "homeCrest": "https://files.fcf.cat/escudos/clubes/escudos/00100_0000833585_lliadamunt_200.png",
+          "awayCrest": "https://files.fcf.cat/escudos/clubes/escudos/00100_0001272541_lliqui.png"
+        },
         {
           "matchday": "J.10",
           "date": "12/12/26",
@@ -871,18 +883,6 @@
           "awayScore": 4,
           "homeCrest": "https://files.fcf.cat/escudos/clubes/escudos/00100_0000833585_lliadamunt_200.png",
           "awayCrest": "https://files.fcf.cat/escudos/clubes/escudos/00100_0001172696_LourdesPNG.png"
-        },
-        {
-          "matchday": "J.8",
-          "date": "16/12/26",
-          "time": "19:00",
-          "status": "upcoming",
-          "homeTeam": "LLIÇA D'AMUNT, C.E. \"B\"",
-          "awayTeam": "LLIÇA DE VALL C.F. \"B\"",
-          "homeScore": null,
-          "awayScore": null,
-          "homeCrest": "https://files.fcf.cat/escudos/clubes/escudos/00100_0000833585_lliadamunt_200.png",
-          "awayCrest": "https://files.fcf.cat/escudos/clubes/escudos/00100_0001272541_lliqui.png"
         },
         {
           "matchday": "J.11",
@@ -2009,14 +2009,14 @@
         "awayCrest": "https://files.fcf.cat/escudos/clubes/escudos/00100_0000000105_ESCUDO111_edited.png"
       },
       "nextMatch": {
-        "matchday": "J.11",
-        "date": "12/12/26",
-        "time": "11:45",
-        "homeTeam": "MANLLEU, A.E.C. \"A\"",
-        "awayTeam": "LLIÇA D'AMUNT, C.E. \"A\"",
-        "opponent": "MANLLEU, A.E.C. \"A\"",
-        "homeCrest": "https://files.fcf.cat/escudos/clubes/escudos/00100_0001223396_MANLLEU.png",
-        "awayCrest": "https://files.fcf.cat/escudos/clubes/escudos/00100_0000833585_lliadamunt_200.png"
+        "matchday": "J.12",
+        "date": "20/12/26",
+        "time": "11:15",
+        "homeTeam": "LLIÇA D'AMUNT, C.E. \"A\"",
+        "awayTeam": "GRANOLLERS, E.C. \"B\"",
+        "opponent": "GRANOLLERS, E.C. \"B\"",
+        "homeCrest": "https://files.fcf.cat/escudos/clubes/escudos/00100_0000833585_lliadamunt_200.png",
+        "awayCrest": "https://files.fcf.cat/escudos/clubes/escudos/00100_0001161476_Granollers_PNG.png"
       },
       "matches": [
         {
@@ -2138,18 +2138,6 @@
           "awayScore": 3,
           "homeCrest": "https://files.fcf.cat/escudos/clubes/escudos/00100_0000833585_lliadamunt_200.png",
           "awayCrest": "https://files.fcf.cat/escudos/clubes/escudos/00100_0001021752_escut.png"
-        },
-        {
-          "matchday": "J.11",
-          "date": "12/12/26",
-          "time": "11:45",
-          "status": "upcoming",
-          "homeTeam": "MANLLEU, A.E.C. \"A\"",
-          "awayTeam": "LLIÇA D'AMUNT, C.E. \"A\"",
-          "homeScore": null,
-          "awayScore": null,
-          "homeCrest": "https://files.fcf.cat/escudos/clubes/escudos/00100_0001223396_MANLLEU.png",
-          "awayCrest": "https://files.fcf.cat/escudos/clubes/escudos/00100_0000833585_lliadamunt_200.png"
         },
         {
           "matchday": "J.12",
